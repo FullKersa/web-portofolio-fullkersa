@@ -461,7 +461,11 @@ export default function App() {
                       {exp.highlights.map((highlight: string, hIdx: number) => (
                         <li key={hIdx} className="flex items-start gap-1.5 group/bullet">
                           <ChevronRight className="text-primary-fixed w-4 h-4 pt-1 shrink-0 group-hover/bullet:translate-x-1 transition-transform" />
-                          <span>{highlight}</span>
+                          <span>
+                            {highlight.split(/\*\*(.+?)\*\*/g).map((part, index) =>
+                              index % 2 === 0 ? part : <strong key={index}>{part}</strong>
+                            )}
+                          </span>
                         </li>
                       ))}
                     </ul>
@@ -510,16 +514,16 @@ export default function App() {
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
-                {certifications.map((cert: any) => (
+                {certifications.map((cert) => (
                   <div key={cert.name} className="glass-card p-4 rounded flex flex-col justify-between hover:border-secondary-fixed/20 transition-all bg-black/10">
                     <div>
                       <div className="flex justify-between items-center mb-2 font-mono text-[9px] text-secondary-fixed font-semibold uppercase">
                         <span>
-                          {cert.name.toLowerCase().includes('account') || cert.name.toLowerCase().includes('brevet') 
+                          {cert.category ?? (cert.name.toLowerCase().includes('account') || cert.name.toLowerCase().includes('brevet')
                             ? 'ACCOUNTING & TAX' 
                             : cert.name.toLowerCase().includes('scholarship') 
                               ? 'SCHOLARSHIP / GTM' 
-                              : 'DATA SCIENCE'}
+                              : 'DATA SCIENCE')}
                         </span>
                         <span>{cert.period}</span>
                       </div>
@@ -528,6 +532,16 @@ export default function App() {
                         <p className="font-sans text-xs text-on-surface-variant mt-2 leading-relaxed">{cert.details}</p>
                       )}
                     </div>
+                    {cert.url && (
+                      <a
+                        href={cert.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 self-start text-xs font-semibold text-secondary-fixed underline underline-offset-4"
+                      >
+                        View Certificate ↗
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>

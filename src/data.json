@@ -61,19 +61,20 @@
       "title": "Business Intelligence Analyst & Engineer",
       "company": "Stamps Indonesia",
       "highlights": [
-        "Delivered 30+ customized routine reports for enterprise clients including Levi's, Burger King, and Tim Hortons Singapore, driving data-backed strategic decisions across multi-merchant networks.",
-        "Executed complex ad-hoc analytics including cohort analysis, customer movement tracking, store-level investigations, and forecasting to resolve critical client business inquiries.",
-        "Isolated and generated targeted marketing lists of 100k - 800k users based on multi-criteria behavioral data and customer profile attributes for WhatsApp and email campaigns.",
-        "Engineered Scikit-Learn conversion models that increased email CTR by 22.31% and boosted revenue per open email by 184.36% using an end-to-end Django, Pandas, and NumPy pipeline.",
-        "Bridged technical and non-technical stakeholders by translating complex data pipeline anomalies and operational insights into clear, actionable business strategies.",
-        "Designed and deployed user-based Association Rule recommendation systems from scratch, delivering personalized product suggestions to approximately 900,000 users.",
-        "Built 20+ interactive Metabase dashboards using SQL and ClickHouse database infrastructure, while maintaining and debugging Python-based backend production dashboards.",
-        "Automated daily reporting pipelines and pushed encrypted data directly to AWS S3, resolving Sentry log flaws to ensure robust production delivery.",
-        "Sanitized over 1 million database entries and established automated data validation protocols to completely eliminate presentation-level reporting errors.",
-        "Engineered complex bonus calculation systems for Cimory (BSM, BPK, TPJ, MBM) with multi-criteria eligibility filters spanning attendance, timelines, and sales experience.",
-        "Optimized critical reporting queries 10x to 100x using cursor-based pagination, completely eliminating server Out-Of-Memory (OOM) errors on 1M+ record datasets.",
-        "Developed 8+ automated test suites to validate data integrity for high-stakes financial rewards and loyalty point allocation calculations.",
-        "Maintained production-grade code quality by integrating static type checking (mypy) and automated linting within comprehensive GitHub CI/CD workflows."
+        "Architected automated data extraction pipelines to centralize and standardize key metrics (revenue, orders, AOV, and SKU performance) into 30+ customized routine reports for clients such as Levi’s, Burger King, Kawan Lama Group, and Tim Hortons Singapore.",
+        "Prepared and delivered datasets to client teams in Singapore, India, and other markets, supporting their machine learning projects and regional reporting.",
+        "Engineered reusable data models and analytical views to streamline product performance data, spillover impact data, cohort data, customer movement tracking, segmentation/clustering, forecasting, store-level investigative insights, and A/B testing.",
+        "Developed high-performance SQL and Django queries to extract and process large-scale marketing audience segments of **100k to 800k** records based on complex filtering criteria.",
+        "Developed targeted machine learning models using Scikit-Learn, resulting in a **22.31% increase** in email click-through rates and a **184.36% boost in revenue per open email.** Built end-to-end, from Django data extraction and Pandas/NumPy preprocessing to model training and prediction.",
+        "Bridged technical and non-technical stakeholders by translating data insights into clear, actionable language, aligning with marketing teams and clients on report objectives.",
+        "Engineered and took initiative in exploring user-based Association Rule recommendation systems, enabling personalized product suggestions for approximately **900,000 users** via Email and WhatsApp.",
+        "Constructed 20+ interactive enterprise Metabase dashboards from scratch by writing complex SQL and ClickHouse query layers to handle internal and routine client reporting.",
+        "Resolved Sentry-reported production issues and automated data cleaning and migration scripts that corrected 1M+ historical records; optimized report generation 10–100x with cursor-based pagination, eliminating OOM errors.",
+        "Engineered backend reporting functions and complex query logic for multi-stage bonus management systems, enabling automated multi-attribute filtering and downloadable report generation across high-volume datasets.",
+        "Maintained production-grade code quality through CI/CD workflows, static type checking (mypy), automated linting, and 8+ test cases validating financial and loyalty point calculations.",
+        "Built an AI insights feature for CRM reports that sends report data to the Claude API and shows key takeaways alongside the numbers, validated through iterative prompt testing.",
+        "Delivered campaign reporting covering acquisition vs. returning member breakdown, transaction and revenue performance, communication effectiveness, and product-level analysis.",
+        "Interviewed candidates for Business Intelligence roles and mentored newly hired BI team members."
       ],
       "tech": ["Python", "SQL", "ClickHouse", "Metabase", "Django", "Scikit-Learn", "AWS S3", "Sentry"]
     },
@@ -174,6 +175,11 @@
     }
   ],
   "certifications": [
+    {
+      "name": "TOEFL",
+      "category": "Language Proficiency",
+      "url": "https://drive.google.com/file/d/14lroFFq6qAH2VMkzLj_CwizdVUkV3l7b/view?usp=sharing"
+    },
     {
       "name": "Mancer x Superteam Indonesia Scholarship",
       "period": "April – June 2026",
